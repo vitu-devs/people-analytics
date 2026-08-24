@@ -124,10 +124,3 @@ O pipeline confere e loga os números-chave a cada execução:
 - **0** FKs nulas no fato (integridade referencial)
 
 ---
-
-## Dashboard
-
-`dashboard/dashboard_exemplo.html`: painel one-page autocontido (dados embutidos)
-com headcount por mês/área/empresa, turnover (voluntário/involuntário, 90 dias),
-diversidade (gênero e raça, geral e em liderança) e custo de pessoal. Basta abrir
-no navegador.
