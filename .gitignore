@@ -1,0 +1,10 @@
+# saidas geradas (reproduziveis via etl_completo.py)
+data/star/
+data/nstech_people.duckdb
+logs/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/

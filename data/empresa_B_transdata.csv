@@ -1,0 +1,151 @@
+cpf,employee_name,emp_id,department,job_title,seniority,manager,hire_date,termination_date,status,termination_type,monthly_salary,gender,ethnicity
+15262181599,Bruno Santos,TR73273,Sales,Gerente,Manager,Gustavo Silva,2017-05-07,,A,,21571.55,Male,White
+53368844431,Mariana Freitas,TR16505,Sales,Analista de Comercial,Sr,Amanda Mendes,2017-04-09,2025-08-14,T,Voluntary,13355.55,Female,White
+49731032417,Paulo Lima,TR25139,Finance,Analista de Financeiro,Jr,Rafael Barbosa,2016-12-18,,A,,2890.38,Male,Brown
+51713395962,Gustavo Almeida,TR39654,Sales,Analista de Comercial,Sr,Renata Freitas,2023-09-10,,A,,13396.24,Male,Indigenous
+93806868793,Lucas Souza,TR72424,Sales,Analista de Comercial,Mid,Rafael Barbosa,2024-04-14,,A,,4834.04,Male,Black
+17223320616,Juliana Rocha,TR36465,IT,Analista de Tecnologia,Mid,Felipe Mendes,2018-04-22,,A,,6551.16,Female,White
+16868548709,Marcelo Nascimento,TR87014,Sales,Analista de Comercial,Sr,Andre Ferreira,2016-07-02,,A,,13550.5,Male,Brown
+19148564679,Thiago Ribeiro,TR89817,IT,Analista de Tecnologia,Jr,Juliana Rodrigues,2017-03-31,,A,,3106.09,Male,White
+06530745054,Amanda Araujo,TR50756,Sales,Analista de Comercial,Mid,Renata Freitas,2024-01-04,,A,,5060.26,Female,White
+54691373678,Thiago Costa,TR59009,Customer Service,Analista de Atendimento,Mid,Gabriel Costa,2024-12-08,,A,,5066.45,Male,White
+89023303070,Felipe Oliveira,TR57235,Customer Service,Analista de Atendimento,Mid,Rafael Oliveira,2018-01-16,,A,,5640.17,Male,White
+35797279855,Priscila Rocha,TR31432,Customer Service,Analista de Atendimento,Mid,Renata Freitas,2015-09-08,2026-07-08,T,Involuntary,5981.38,Female,Asian
+33346800722,Bruno Almeida,TR88792,Customer Service,Analista de Atendimento,Jr,Gustavo Silva,2019-10-22,,A,,2854.92,Male,White
+66574374896,Debora Almeida,TR86609,Operations,Analista de Operacoes,Jr,Rodrigo Barbosa,2021-03-05,,A,,4080.23,Female,Indigenous
+17154544432,Vanessa Barbosa,TR77802,Operations,Analista de Operacoes,Mid,Leandro Costa,2021-09-11,,A,,6830.3,Female,Brown
+74466609935,Daniel Araujo,TR39145,IT,Analista de Tecnologia,Jr,Juliana Souza,2015-07-28,2020-08-17,T,Voluntary,3987.39,Male,White
+41724825135,Paulo Carvalho,TR39272,Operations,Analista de Operacoes,Jr,Rafael Barbosa,2019-01-23,,A,,3743.7,Male,White
+70999173816,Carla Carvalho,TR79446,Operations,Analista de Operacoes,Sr,Rafael Barbosa,2017-08-22,2019-11-07,T,Involuntary,9589.11,Female,White
+25217525007,Patricia Lima,TR45851,Operations,Coordenador,Coordinator,Rafael Oliveira,2025-04-06,,A,,14837.73,Female,Brown
+29666676008,Felipe Mendes,TR36137,Operations,Analista de Operacoes,Jr,Beatriz Costa,2016-12-22,,A,,4148.47,Male,White
+35421689421,Diego Rocha,TR15992,Operations,Analista de Operacoes,Jr,Rafael Barbosa,2020-07-31,2023-02-25,T,Voluntary,3187.0,Male,White
+57532603323,Eduardo Rocha,TR12872,IT,Analista de Tecnologia,Jr,Andre Ferreira,2018-01-01,,A,,3843.45,Male,White
+90100167618,Vanessa Santos,TR43126,Operations,Analista de Operacoes,Jr,Juliana Rodrigues,2016-02-03,,A,,3503.39,Female,Brown
+99261891411,Rodrigo Silva,TR75239,IT,Analista de Tecnologia,Sr,Rafael Oliveira,2021-01-20,2026-02-27,T,Voluntary,9875.5,Male,Brown
+42087375300,Marcelo Rocha,TR98032,IT,Analista de Tecnologia,Mid,Eduardo Lima,2024-03-10,,A,,7945.43,Male,Black
+37447012045,Bruno Rocha,TR98705,IT,Gerente,Manager,Fabio Barbosa,2020-09-27,,A,,18971.63,Male,White
+22557941552,Camila Souza,TR24920,HR,Analista de Recursos,Sr,Amanda Mendes,2015-03-21,2015-04-29,T,Voluntary,13198.14,Female,White
+62120216979,Priscila Rodrigues,TR98918,Operations,Analista de Operacoes,Jr,Diego Ribeiro,2025-09-22,,A,,4288.3,Female,White
+77167014508,Renata Carvalho,TR85582,Operations,Analista de Operacoes,Mid,Leandro Costa,2017-12-06,,A,,6725.4,Female,White
+63756289002,Diego Rocha,TR76265,IT,Analista de Tecnologia,Sr,Juliana Rodrigues,2017-02-19,,A,,11209.36,Male,White
+40838663177,Felipe Oliveira,TR85108,Customer Service,Analista de Atendimento,Sr,Diego Ribeiro,2022-06-03,,A,,12541.74,Male,Brown
+16608801994,Tatiane Gomes,TR76628,IT,Analista de Tecnologia,Mid,Juliana Souza,2015-05-26,,A,,5707.09,Female,White
+75899757113,Priscila Nascimento,TR10287,Operations,Analista de Operacoes,Mid,Fabio Barbosa,2020-01-01,,A,,5775.37,Female,White
+27261493316,Bruna Barbosa,TR38257,IT,Analista de Tecnologia,Mid,Diego Ribeiro,2016-01-11,2016-03-19,T,Voluntary,6399.51,Female,White
+77982708086,Rodrigo Nascimento,TR86692,Operations,Analista de Operacoes,Jr,Juliana Rodrigues,2017-10-06,2026-02-21,T,Involuntary,3021.03,Male,White
+86693465472,Lucas Souza,TR28111,Sales,Coordenador,Coordinator,Gabriel Silva,2022-03-21,,A,,15159.45,Male,Brown
+83339452288,Marcos Almeida,TR93476,Sales,Analista de Comercial,Sr,Fabio Barbosa,2022-01-15,,A,,13114.23,Male,White
+84608106200,Vinicius Barbosa,TR36201,Sales,Analista de Comercial,Mid,Renata Freitas,2024-05-12,2026-02-20,T,Voluntary,6236.49,Male,Brown
+43805719838,Felipe Almeida,TR60972,IT,Analista de Tecnologia,Mid,Leandro Costa,2016-05-23,,A,,6904.5,Male,White
+80043973598,Andre Santos,TR89087,Finance,Analista de Financeiro,Mid,Rafael Oliveira,2022-01-05,2025-10-29,T,Voluntary,7778.37,Male,Brown
+22816064842,Rodrigo Almeida,TR31093,Marketing,Analista de Marketing,Mid,Renata Freitas,2016-09-02,,A,,6167.36,Male,Brown
+94798515832,Priscila Lima,TR78236,IT,Analista de Tecnologia,Jr,Eduardo Lima,2016-02-21,,A,,2961.93,Female,White
+33555439878,Felipe Ribeiro,TR95105,Operations,Analista de Operacoes,Jr,Gustavo Silva,2022-11-02,,A,,3759.94,Male,White
+05616484085,Vanessa Gomes,TR77411,Operations,Analista de Operacoes,Jr,Andre Ferreira,2020-06-20,,A,,3273.58,Female,Black
+11288013361,Rafael Almeida,TR36945,Sales,Analista de Comercial,Jr,Juliana Souza,2026-07-11,2026-07-24,T,Involuntary,4349.06,Male,White
+01102481934,Leandro Oliveira,TR63429,IT,Diretor,Director,Amanda Mendes,2022-06-10,,A,,33885.46,Male,White
+90158144914,Fabio Souza,TR67367,Customer Service,Gerente,Manager,Amanda Mendes,2016-06-02,,A,,24483.5,Male,Brown
+84245088210,Ana Martins,TR10659,Operations,Analista de Operacoes,Jr,Amanda Mendes,2023-10-09,,A,,3091.77,Female,Brown
+22239431290,Vinicius Ferreira,TR81939,Sales,Gerente,Manager,Diego Ribeiro,2026-06-30,,A,,23013.95,Male,Brown
+97552314913,Bruno Almeida,TR51652,HR,Analista de Recursos,Jr,Juliana Rodrigues,2019-06-06,,A,,3964.82,Male,White
+56205336452,Daniel Almeida,TR99073,Operations,Analista de Operacoes,Mid,Fabio Barbosa,2023-03-05,2025-12-01,T,Involuntary,6945.09,Male,Brown
+29142834110,Eduardo Gomes,TR76476,IT,Analista de Tecnologia,Jr,Gustavo Silva,2017-06-10,2018-12-15,T,Voluntary,3440.24,Male,Brown
+84887256394,Ricardo Araujo,TR27548,Sales,Analista de Comercial,Jr,Diego Ribeiro,2015-10-28,,A,,4131.06,Male,White
+92827229927,Bruno Araujo,TR57028,Sales,Analista de Comercial,Mid,Gabriel Costa,2020-05-10,,A,,5771.05,Male,White
+38567700518,Tatiane Costa,TR93042,IT,Analista de Tecnologia,Mid,Renata Freitas,2015-12-17,,A,,4756.57,Female,White
+91846386557,Marcelo Mendes,TR73191,Operations,Diretor,Director,Gustavo Silva,2023-03-12,,A,,34414.71,Male,Brown
+32225913651,Lucas Gomes,TR73113,Finance,Analista de Financeiro,Jr,Juliana Rodrigues,2021-04-19,2026-03-24,T,Voluntary,3087.63,Male,Brown
+02992280920,Ricardo Pereira,TR31802,Operations,Analista de Operacoes,Mid,Renata Freitas,2020-06-19,,A,,6810.68,Male,White
+41379772369,Marcos Araujo,TR28705,Customer Service,Analista de Atendimento,Mid,Larissa Santos,2015-06-02,,A,,6655.8,Male,Black
+62103886291,Diego Gomes,TR33255,IT,Gerente,Manager,Juliana Rodrigues,2023-06-26,2026-02-21,T,Involuntary,25166.82,Male,Brown
+72980686508,Daniel Santos,TR66224,Operations,Gerente,Manager,Leandro Costa,2017-02-02,,A,,24454.49,Male,White
+62473149864,Paulo Araujo,TR34775,Sales,Analista de Comercial,Sr,Gustavo Silva,2017-03-11,2025-09-05,T,Involuntary,10179.66,Male,Black
+35651269448,Carlos Mendes,TR65517,Customer Service,Analista de Atendimento,Jr,Beatriz Costa,2023-05-31,2026-07-30,T,Involuntary,3741.46,Male,White
+25887449562,Fabio Ferreira,TR96413,Operations,Analista de Operacoes,Jr,Rodrigo Barbosa,2025-10-27,2026-02-13,T,Voluntary,3577.6,Male,Brown
+89026012796,Eduardo Pereira,TR21552,Sales,Analista de Comercial,Sr,Eduardo Lima,2022-08-04,,A,,8650.33,Male,White
+98490277038,Vanessa Oliveira,TR47487,Operations,Coordenador,Coordinator,Rafael Oliveira,2023-12-27,,A,,17892.14,Female,Brown
+56101438889,Debora Santos,TR86818,Operations,Analista de Operacoes,Mid,Rafael Oliveira,2018-10-20,,A,,6332.94,Female,Brown
+54393769042,Bruno Oliveira,TR63363,HR,Analista de Recursos,Mid,Andre Ferreira,2022-10-22,,A,,6491.89,Male,Brown
+48947697357,Fernanda Rocha,TR99337,Customer Service,Analista de Atendimento,Jr,Diego Ribeiro,2026-07-06,,A,,3393.75,Female,White
+35658804341,Carlos Martins,TR62288,Customer Service,Analista de Atendimento,Mid,Fabio Barbosa,2019-12-11,,A,,4916.69,Male,Brown
+23733343333,Mariana Martins,TR91080,Marketing,Analista de Marketing,Jr,Beatriz Costa,2021-01-13,2024-12-05,T,Involuntary,3351.64,Female,Brown
+90807595794,Camila Souza,TR74330,IT,Analista de Tecnologia,Mid,Larissa Santos,2026-01-18,,A,,7786.91,Female,Brown
+08678085627,Marcos Rodrigues,TR25776,Sales,Analista de Comercial,Mid,Andre Ferreira,2017-11-16,,A,,5964.27,Male,Black
+55942843479,Carlos Silva,TR54970,Operations,Analista de Operacoes,Sr,Beatriz Costa,2017-04-05,,A,,12077.56,Male,White
+64729293143,Aline Ferreira,TR82789,HR,Analista de Recursos,Jr,Gabriel Silva,2023-03-10,,A,,3584.47,Female,White
+02672885744,Rodrigo Lima,TR83680,HR,Analista de Recursos,Mid,Gabriel Costa,2025-08-10,2026-01-14,T,Voluntary,7373.12,Male,Black
+50305641395,Renata Rodrigues,TR25890,Customer Service,Analista de Atendimento,Mid,Beatriz Costa,2017-02-27,,A,,5275.17,Female,Brown
+55877169472,Daniel Ferreira,TR31964,IT,Coordenador,Coordinator,Fabio Barbosa,2021-05-20,,A,,17253.31,Male,White
+25355449647,Debora Mendes,TR57600,Operations,Analista de Operacoes,Sr,Andre Ferreira,2016-10-10,,A,,10519.8,Female,White
+41326111780,Leandro Pereira,TR13455,HR,Analista de Recursos,Sr,Amanda Mendes,2020-04-06,,A,,9102.29,Male,Brown
+43347228200,Bruno Souza,TR96972,Sales,Analista de Comercial,Sr,Beatriz Costa,2023-09-29,,A,,9585.37,Male,White
+87282997968,Diego Martins,TR93858,Operations,Analista de Operacoes,Mid,Juliana Souza,2021-02-09,,A,,6226.22,Male,Black
+45642400825,Vanessa Martins,TR47586,Operations,Analista de Operacoes,Mid,Juliana Rodrigues,2024-11-28,2025-02-03,T,Voluntary,6469.67,Female,White
+36866326634,Leandro Almeida,TR20382,Operations,Gerente,Manager,Gabriel Silva,2023-05-19,,A,,25238.88,Male,Brown
+84631224179,Marcos Freitas,TR69345,Sales,Analista de Comercial,Mid,Renata Freitas,2021-05-21,2026-01-06,T,Involuntary,7397.78,Male,White
+44270312073,Lucas Santos,TR54815,Marketing,Coordenador,Coordinator,Gabriel Silva,2017-04-17,,A,,19762.19,Male,Brown
+12046187234,Tatiane Carvalho,TR60014,Customer Service,Analista de Atendimento,Sr,Gustavo Silva,2022-05-29,,A,,10858.35,Female,Brown
+37183764520,Larissa Araujo,TR82034,Sales,Analista de Comercial,Jr,Andre Ferreira,2015-10-02,,A,,4153.85,Female,Brown
+81883552312,Bruna Nascimento,TR11170,HR,Analista de Recursos,Mid,Gabriel Costa,2019-11-20,,A,,5287.86,Female,Brown
+00528127358,Bruno Costa,TR94495,Operations,Gerente,Manager,Beatriz Costa,2022-08-04,,A,,19899.05,Male,White
+77848739285,Fabio Carvalho,TR52425,Customer Service,Diretor,Director,Diego Ribeiro,2015-11-20,,A,,48134.82,Male,White
+70862095935,Marcos Lima,TR18302,Customer Service,Gerente,Manager,Juliana Souza,2023-03-27,,A,,23471.12,Male,Brown
+94565118102,Rodrigo Rocha,TR33414,Operations,Analista de Operacoes,Mid,Gabriel Costa,2018-06-16,,A,,6965.81,Male,White
+78994053910,Tatiane Ferreira,TR37359,Customer Service,Analista de Atendimento,Mid,Juliana Rodrigues,2023-09-19,2025-02-15,T,Involuntary,4906.53,Female,White
+50948014138,Bruno Gomes,TR22729,Operations,Analista de Operacoes,Mid,Rodrigo Barbosa,2024-04-30,,A,,7306.01,Male,Brown
+19576122868,Marcos Costa,TR54238,Operations,Gerente,Manager,Larissa Santos,2024-04-24,2026-05-09,T,Voluntary,24933.8,Male,White
+56659398368,Daniel Gomes,TR43303,Operations,Analista de Operacoes,Sr,Beatriz Costa,2022-04-13,,A,,13689.35,Male,White
+90824043350,Eduardo Araujo,TR46170,Operations,Analista de Operacoes,Mid,Juliana Souza,2021-05-19,,A,,4503.43,Male,White
+22459334419,Ricardo Mendes,TR62402,Operations,Analista de Operacoes,Mid,Rafael Oliveira,2022-12-23,,A,,5043.74,Male,Black
+94096105566,Diego Martins,TR25799,Sales,Analista de Comercial,Mid,Leandro Costa,2017-02-20,,A,,5191.74,Male,Brown
+48058925832,Daniel Silva,TR16621,Finance,Analista de Financeiro,Jr,Amanda Mendes,2016-03-19,,A,,3942.59,Male,White
+22517908641,Daniel Mendes,TR62235,Operations,Gerente,Manager,Andre Ferreira,2023-11-05,,A,,20698.69,Male,White
+93898331465,Patricia Lima,TR99749,Marketing,Analista de Marketing,Jr,Eduardo Lima,2023-11-13,2025-08-04,T,Involuntary,3639.61,Female,Brown
+09749930972,Vinicius Nascimento,TR40603,IT,Analista de Tecnologia,Mid,Rafael Oliveira,2022-09-23,2026-06-08,T,Involuntary,5798.86,Male,White
+40514770538,Lucas Oliveira,TR37770,Customer Service,Analista de Atendimento,Jr,Rafael Oliveira,2018-04-24,,A,,2995.4,Male,White
+06980420439,Marcelo Barbosa,TR45557,IT,Analista de Tecnologia,Jr,Gabriel Costa,2018-03-03,2025-10-20,T,Voluntary,3692.26,Male,White
+10463681579,Carlos Oliveira,TR79672,IT,Analista de Tecnologia,Mid,Eduardo Lima,2023-01-29,,A,,5886.86,Male,Brown
+38457620555,Bianca Gomes,TR91950,Sales,Analista de Comercial,Mid,Rafael Barbosa,2015-11-22,,A,,6530.53,Female,White
+08432562168,Bianca Rodrigues,TR98866,Sales,Analista de Comercial,Mid,Leandro Costa,2023-09-07,,A,,7401.95,Female,White
+78232983248,Sabrina Lima,TR27727,Customer Service,Analista de Atendimento,Jr,Gabriel Silva,2022-05-21,,A,,3550.93,Female,Asian
+25205664742,Lucas Mendes,TR34632,Operations,Analista de Operacoes,Mid,Rodrigo Barbosa,2017-08-27,2019-09-14,T,Voluntary,7741.43,Male,Brown
+93305172897,Ana Freitas,TR95140,IT,Analista de Tecnologia,Mid,Beatriz Costa,2020-03-06,2021-11-10,T,Voluntary,6719.95,Female,White
+06046333127,Renata Martins,TR90879,Finance,Analista de Financeiro,Sr,Juliana Rodrigues,2020-01-28,,A,,10856.21,Female,White
+56999880817,Eduardo Costa,TR69886,Operations,Analista de Operacoes,Jr,Gabriel Costa,2023-07-14,2026-01-20,T,Involuntary,3606.85,Male,Brown
+86803476447,Gustavo Rocha,TR31821,IT,Analista de Tecnologia,Jr,Gabriel Silva,2015-11-18,,A,,3807.4,Male,Brown
+18129826657,Juliana Rocha,TR13265,Finance,Analista de Financeiro,Jr,Larissa Santos,2025-02-17,2025-04-15,T,Involuntary,4385.89,Female,White
+11175186892,Rodrigo Gomes,TR59634,Operations,Analista de Operacoes,Jr,Juliana Souza,2018-09-05,,A,,2982.08,Male,Brown
+20644742123,Mariana Nascimento,TR10463,Customer Service,Coordenador,Coordinator,Renata Freitas,2018-03-30,,A,,17294.86,Female,White
+33977671990,Tatiane Martins,TR42075,Operations,Analista de Operacoes,Sr,Juliana Souza,2026-01-25,,A,,11260.57,Female,White
+99451016224,Lucas Santos,TR90096,IT,Coordenador,Coordinator,Juliana Souza,2015-09-23,,A,,17233.64,Male,White
+55616814721,Priscila Mendes,TR45968,IT,Analista de Tecnologia,Jr,Fabio Barbosa,2021-09-17,2021-12-09,T,Involuntary,3413.55,Female,White
+98179469548,Marcos Ferreira,TR85385,Operations,Analista de Operacoes,Mid,Beatriz Costa,2017-06-14,,A,,7000.59,Male,Black
+72934301071,Daniel Mendes,TR37175,Operations,Analista de Operacoes,Sr,Gabriel Silva,2026-03-01,,A,,11052.19,Male,White
+34414488501,Carla Carvalho,TR99893,Sales,Analista de Comercial,Mid,Fabio Barbosa,2015-04-03,,A,,6523.11,Female,White
+55770272785,Sabrina Freitas,TR70616,Operations,Analista de Operacoes,Mid,Gabriel Silva,2019-05-09,,A,,7942.37,Female,Brown
+88039551240,Rafael Rocha,TR54453,Operations,Analista de Operacoes,Mid,Amanda Mendes,2022-01-28,,A,,5621.77,Male,Asian
+45046173574,Felipe Mendes,TR38329,Operations,Analista de Operacoes,Sr,Andre Ferreira,2017-08-15,,A,,11648.55,Male,Black
+78078235784,Camila Carvalho,TR52904,Customer Service,Analista de Atendimento,Mid,Felipe Mendes,2017-01-28,,A,,7327.0,Female,Brown
+76810409157,Thiago Rocha,TR16047,IT,Analista de Tecnologia,Mid,Rodrigo Barbosa,2015-10-27,2016-03-14,T,Voluntary,6883.14,Male,White
+53344857142,Andre Silva,TR30643,Sales,Analista de Comercial,Mid,Renata Freitas,2019-09-16,,A,,6550.9,Male,White
+85424932149,Debora Barbosa,TR54399,Customer Service,Analista de Atendimento,Jr,Juliana Souza,2022-11-09,,A,,3690.45,Female,Indigenous
+60166299795,Lucas Silva,TR50952,Operations,Analista de Operacoes,Mid,Fabio Barbosa,2017-05-17,2021-12-07,T,Involuntary,6216.87,Male,White
+92171747733,Gabriel Oliveira,TR28837,Customer Service,Analista de Atendimento,Jr,Renata Freitas,2025-06-11,,A,,4534.82,Male,White
+77017157724,Fabio Pereira,TR55693,Operations,Analista de Operacoes,Mid,Felipe Mendes,2022-04-14,,A,,7015.85,Male,Brown
+87696393827,Fabio Souza,TR60307,Customer Service,Analista de Atendimento,Sr,Eduardo Lima,2021-10-10,,A,,10024.3,Male,White
+83219719975,Sabrina Ribeiro,TR82756,IT,Analista de Tecnologia,Jr,Rodrigo Barbosa,2022-09-04,,A,,4173.1,Female,Black
+57013290227,Felipe Almeida,TR79632,Sales,Coordenador,Coordinator,Rafael Barbosa,2023-07-02,,A,,12570.77,Male,Brown
+49465190986,Sabrina Gomes,TR26718,Operations,Analista de Operacoes,Sr,Rafael Barbosa,2022-02-06,,A,,9237.47,Female,Black
+14036965666,Leticia Santos,TR67041,Operations,Analista de Operacoes,Mid,Juliana Souza,2023-01-21,,A,,4555.44,Female,Brown
+62422010276,Mariana Martins,TR27796,Operations,Analista de Operacoes,Jr,Eduardo Lima,2023-01-30,,A,,3094.99,Female,Brown
+92786876532,Aline Gomes,TR65675,Sales,Analista de Comercial,Jr,Gustavo Silva,2024-07-19,,A,,4388.84,Female,White
+00975197128,Gustavo Rocha,TR46624,Operations,Analista de Operacoes,Mid,Diego Ribeiro,2023-03-26,,A,,5531.73,Male,White
+89490580778,Marcos Freitas,TR71503,Operations,Analista de Operacoes,Sr,Fabio Barbosa,2016-10-01,2020-07-14,T,Voluntary,8576.77,Male,Brown
+94079290490,Bruna Almeida,TR47593,Finance,Analista de Financeiro,Mid,Juliana Rodrigues,2021-10-26,,A,,5158.81,Female,Asian
+94440192927,Bianca Oliveira,TR58466,Operations,Analista de Operacoes,Sr,Larissa Santos,2017-12-21,,A,,13137.51,Female,White
+51292766372,Larissa Martins,TR37637,Sales,Analista de Comercial,Jr,Beatriz Costa,2015-09-29,,A,,3162.21,Female,White
+47836674286,Amanda Souza,TR11554,Sales,Analista de Comercial,Mid,Rafael Barbosa,2025-09-06,,A,,4725.94,Female,White
+18569454414,Eduardo Araujo,TR95766,IT,Analista de Tecnologia,Sr,Amanda Mendes,2015-12-03,2018-03-13,T,Voluntary,12165.21,Male,White
+58001061817,Gustavo Mendes,TR56073,Sales,Analista de Comercial,Sr,Leandro Costa,2019-01-13,,A,,12671.48,Male,Brown
+93911192692,Marcelo Ferreira,TR24528,Operations,Analista de Operacoes,Mid,Larissa Santos,2016-04-10,,A,,4681.32,Male,Brown

@@ -1,0 +1,7 @@
+# nstech People Analytics - dependencias do ETL
+# Python 3.9+  |  instalar com: pip install -r requirements.txt
+
+duckdb>=1.0      # transform + load (SQL) e export Parquet
+pandas>=2.0      # extract (leitura das 3 fontes) e staging
+numpy>=1.24      # geracao das fontes ficticias (gerar_dados.py)
+openpyxl>=3.1    # leitura/escrita do XLSX (Cargo Prime)
